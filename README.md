@@ -202,11 +202,11 @@ I used the **Code0 (CodeZero AI IDE)** VS Code extension during development. _Wr
 
 | # | Task | Prompt I used | How Code0 helped | What I verified myself | Outcome |
 |---|---|---|---|---|---|
-| 1 | Understanding the application | _your prompt_ | _what it explained_ | _files you opened and checked_ | _result_ |
-| 2 | Creating an API endpoint | _your prompt_ | _what it produced_ | _how you tested it_ | _result_ |
-| 3 | Database integration | _your prompt_ | _what it suggested_ | _what you checked in Atlas_ | _result_ |
-| 4 | Debugging | _your prompt_ | _bugs it found_ | _which ones you reproduced_ | _result_ |
-| 5 | Testing | _your prompt_ | _tests it wrote_ | _what passed or failed_ | _result_ |
+| 1 | Understanding the application | "Explain the architecture of this project. Walk through what happens, file by file, when a user uploads a PDF note, from the React form in App.jsx to MongoDB." | [WRITE: what it explained, e.g. the files and the order of the flow] | [WRITE: which files you opened (App.jsx, api.js, noteRoutes.js, upload.js, noteController.js) and whether they matched] | [WRITE: what you learned, anything it got wrong] |
+| 2 | Creating an API endpoint | "In backend/routes/noteRoutes.js and backend/controllers/noteController.js, add a GET /api/notes/mine endpoint that returns only the logged-in user's notes. Use the existing auth middleware and follow the existing code style." | [WRITE: what code it produced and where it put it] | [WRITE: how you tested it, e.g. curl with no token gives 401, with a token gives your notes] | [WRITE: worked, or what you had to fix] |
+| 3 | Database integration | "Review backend/models/Note.js and User.js. Suggest MongoDB indexes for searching notes by title and subject, and explain why each one helps." | [WRITE: which indexes it suggested and why] | [WRITE: which ones you applied and what you saw in Atlas under Indexes] | [WRITE: what you kept or rejected, and why] |
+| 4 | Debugging | "Use the Bug Hunter agent on the backend. Find bugs or missing error handling in noteController.js and upload.js." | [WRITE: the bugs or risks it reported] | [WRITE: which ones you reproduced yourself and which you could not] | [WRITE: what you fixed] |
+| 5 | Testing | "Use the Test Writer agent to write API tests for /api/auth/register and /api/auth/login covering valid input, missing fields, a duplicate email and a wrong password." | [WRITE: which tests it wrote] | [WRITE: whether you ran them, and which passed or failed] | [WRITE: final result, and fixes you made] |
 
 ## Author
-Built by **Shenishetty Nikhitha** as part of a full-stack development assignment.
+Built by **shenishetty nikhitha** as part of a full-stack development assignment.
